@@ -6,26 +6,16 @@ nella scheda **Risposte dal sito** (la scheda del vecchio Google Form resta com'
 
 Link pubblico (GitHub Pages): https://aliosaaaa.github.io/mensa/
 
-## Collegare il foglio (una volta sola, 5 minuti)
+## Stato (15/12/2026): COLLEGATO E TESTATO
 
-1. Apri il foglio «Feedback menù mensa (Risposte)» → menu **Estensioni → Apps Script**.
-2. Nell'editor: cancella il contenuto di `Codice.gs` e incolla il file `Codice.gs` di questa cartella.
-3. Icona **+** accanto a «File» → **HTML** → chiamalo `index` → incolla dentro il file `index.html` di questa cartella.
-4. In alto a destra **Distribuisci → Nuova distribuzione** → ingranaggio → **App web**:
-   - Esegui come: **Me**
-   - Chi può accedere: **Chiunque**
-   → **Distribuisci** → **Autorizza l'accesso** (account Google del foglio) → Consenti.
-5. Copia l'**URL dell'app web** (finisce con `/exec`) e incollalo in chat a Claude:
-   lo mette in `index.html` (riga `const ENDPOINT`) e aggiorna la pagina su GitHub Pages.
+Apps Script «Form mensa genitori» è legato al foglio (Estensioni → Apps Script), con i due file
+`Codice.gs` e `index` (HTML), distribuito come app web (esegui come Aliosha, accesso: chiunque).
+L'URL `/exec` è dentro `index.html` (`const ENDPOINT`). Prova fatta dalla pagina pubblica: la riga
+arriva nella scheda «Risposte dal sito».
 
-Quell'URL `/exec` è già un form funzionante da solo (brutto da leggere, ma funziona):
-se serve subito, si può mandare anche quello.
-
-Prova: nell'editor scegli la funzione `testLocale` → **Esegui** → nel foglio compare la scheda
-«Risposte dal sito» con una riga di prova (cancellala).
-
-Avviso email a ogni risposta: in `Codice.gs` metti la tua email in `AVVISA_EMAIL` e ridistribuisci
-(Distribuisci → Gestisci distribuzioni → matita → Versione: Nuova → Distribuisci).
+Se si cambia `Codice.gs`: incollarlo di nuovo nell'editor Apps Script, poi
+Distribuisci → Gestisci distribuzioni → matita → Versione: Nuova → Distribuisci (l'URL resta lo stesso).
+Avviso email a ogni risposta: mettere l'email in `AVVISA_EMAIL` e ridistribuire come sopra.
 
 ## Modifiche alla pagina
 
